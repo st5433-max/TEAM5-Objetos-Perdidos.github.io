@@ -1,108 +1,127 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Modificar Objeto - Objetos Perdidos UTR</title>
-  <link rel="icon" href="icon.png" type="image/png">
-  <link rel="stylesheet" href="index.css">
-  <link rel="stylesheet" href="modificar.css">
-</head>
-<body>
-
-  <!-- Encabezado con logotipos y navegación -->
-  <header>
-    <div class="logos">
-      <img src="logo-bis.png" alt="Universidad Tecnológica El Retoño y BIS Universities">
-    </div>
-
-    <nav>
-      <a href="index.html">Inicio</a>
-      <a href="lista.html">Lista de Objetos</a>
-      <a href="historial.html">Historial</a>
-      <a href="modificar.html" class="activo">Modificar Objeto</a>
-      <a href="contacto.html">Contacto</a>
-    </nav>
-  </header>
-
-  <!-- Contenido principal -->
-  <main>
-    <section class="tarjeta">
-      <div class="tarjeta-encabezado">
-        <h1>Modificar Objeto</h1>
-        <p>Actualiza la información y el estado del objeto registrado en el sistema.</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modificar Objeto - Objetos Perdidos UTR</title>
+    <link rel="icon" href="icon.png" type="image/png" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="modificar.css" />
+  </head>
+  <body>
+    <!-- Encabezado con logotipos y navegación -->
+    <header>
+      <div class="logos">
+        <img
+          src="logo-bis.png"
+          alt="Universidad Tecnológica El Retoño y BIS Universities"
+        />
       </div>
-
-      <form action="#" method="post">
-        <div class="formulario-grid">
-
-          <!-- Campo principal destacado: Estado -->
-          <div class="campo campo-completo campo-estado">
-            <label for="estado">Estado del objeto</label>
-            <select id="estado" name="estado" required>
-              <option value="" disabled selected>Selecciona un estado...</option>
-              <option value="encontrado">Encontrado</option>
-              <option value="devuelto">Devuelto</option>
-              <option value="desechado">Desechado</option>
-            </select>
-          </div>
-
-          <div class="campo">
-            <label for="nombre">Nombre del objeto</label>
-            <input type="text" id="nombre" name="nombre" placeholder="Ej. Mochila negra, Llaves..." required>
-          </div>
-
-          <div class="campo">
-            <label for="foto">Foto del objeto</label>
-            <input type="file" id="foto" name="foto" accept="image/*">
-          </div>
-
-          <div class="campo">
-            <label for="fecha">Fecha de registro</label>
-            <input type="date" id="fecha" name="fecha" required>
-          </div>
-
-          <div class="campo">
-            <label for="lugar">Lugar donde fue encontrado</label>
-            <input type="text" id="lugar" name="lugar" placeholder="Ej. Biblioteca, Edificio B..." required>
-          </div>
-
-          <div class="campo">
-            <label for="reportado">Nombre de quien lo reportó</label>
-            <input type="text" id="reportado" name="reportado" placeholder="Nombre completo" required>
-          </div>
-
-          <div class="campo">
-            <label for="telefono">Teléfono de contacto</label>
-            <input type="tel" id="telefono" name="telefono" placeholder="Ej. 449 123 4567" required>
-          </div>
-
-          <div class="campo campo-completo">
-            <label for="correo">Correo institucional</label>
-            <input
-              type="email"
-              id="correo"
-              name="correo"
-              placeholder="st0000@utr.edu.mx"
-              pattern="st[0-9]{4}@utr\.edu\.mx"
-              title="Debe seguir el formato st####@utr.edu.mx"
-              required
-            >
-          </div>
-
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="lista.html">Lista de Objetos</a>
+        <a href="historial.html">Historial</a>
+        <a href="modificar.html" class="activo">Modificar Objeto</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </header>
+    <!-- Contenido principal -->
+    <main>
+      <section class="tarjeta">
+        <div class="tarjeta-encabezado">
+          <h1>Modificar Objeto</h1>
+          <p>
+            Actualiza la información y el estado del objeto registrado en el
+            sistema.
+          </p>
         </div>
-
-        <div class="acciones">
-          <button type="reset" class="btn btn-secundario">Cancelar</button>
-          <button type="submit" class="btn btn-primario">Guardar cambios</button>
-        </div>
-      </form>
-    </section>
-  </main>
-
-  <footer>
-    Sistema de Objetos Perdidos y Encontrados &mdash; Universidad Tecnológica El Retoño (UTR)
-  </footer>
-
-</body>
+        <form action="#" method="post">
+          <div class="formulario-grid">
+            <!-- Campo principal destacado: Estado -->
+            <div class="campo campo-completo campo-estado">
+              <label for="estado">Estado del objeto</label>
+              <select id="estado" name="estado" required>
+                <option value="" disabled selected>
+                  Selecciona un estado...
+                </option>
+                <option value="encontrado">Encontrado</option>
+                <option value="devuelto">Devuelto</option>
+                <option value="desechado">Desechado</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="nombre">Nombre del objeto</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Ej. Mochila negra, Llaves..."
+                required
+              />
+            </div>
+            <div class="campo">
+              <label for="foto">Foto del objeto</label>
+              <input type="file" id="foto" name="foto" accept="image/*" />
+            </div>
+            <div class="campo">
+              <label for="fecha">Fecha de registro</label>
+              <input type="date" id="fecha" name="fecha" required />
+            </div>
+            <div class="campo">
+              <label for="lugar">Lugar donde fue encontrado</label>
+              <input
+                type="text"
+                id="lugar"
+                name="lugar"
+                placeholder="Ej. Biblioteca, Edificio B..."
+                required
+              />
+            </div>
+            <div class="campo">
+              <label for="reportado">Nombre de quien lo reportó</label>
+              <input
+                type="text"
+                id="reportado"
+                name="reportado"
+                placeholder="Nombre completo"
+                required
+              />
+            </div>
+            <div class="campo">
+              <label for="telefono">Teléfono de contacto</label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                placeholder="Ej. 449 123 4567"
+                required
+              />
+            </div>
+            <div class="campo campo-completo">
+              <label for="correo">Correo institucional</label>
+              <input
+                type="email"
+                id="correo"
+                name="correo"
+                placeholder="st0000@utr.edu.mx"
+                pattern="st[0-9]{4}@utr\.edu\.mx"
+                title="Debe seguir el formato st####@utr.edu.mx"
+                required
+              />
+            </div>
+          </div>
+          <div class="acciones">
+            <button type="reset" class="btn btn-secundario">Cancelar</button>
+            <button type="submit" class="btn btn-primario">
+              Guardar cambios
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer>
+      Sistema de Objetos Perdidos y Encontrados &mdash; Universidad Tecnológica
+      El Retoño (UTR)
+    </footer>
+  </body>
 </html>
