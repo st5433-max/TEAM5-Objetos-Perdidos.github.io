@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Objetos Perdidos - UTR</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="lista.css">
+</head>
+<body>
+
+  <!-- Encabezado institucional -->
+  <header>
+    <div class="logos">
+      <img src="logo-bis.png" alt="Universidad Tecnológica El Retoño y BIS Universities">
+    </div>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="lista.html" class="activo">Lista de Objetos</a>
+      <a href="historial.html">Historial</a>
+      <a href="modificar.html">Modificar Objeto</a>
+       <a href="contacto.html">Contactos</a>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+    <section class="panel-superior">
+      <div class="panel-encabezado">
+        <div>
+          <h1>Lista de Objetos Perdidos</h1>
+          <p>Consulta los objetos registrados, su estado actual y los datos de contacto.</p>
+        </div>
+        <a href="modificar.html" class="btn btn-primario">Registrar / Modificar</a>
+      </div>
+
+      <!-- Barra de búsqueda y filtro -->
+      <form class="barra-filtro" action="#" method="get">
+        <input type="text" name="buscar" placeholder="Buscar por nombre del objeto, lugar o correo...">
+        <select name="estado">
+          <option value="">Todos los estados</option>
+          <option value="encontrado">Encontrado</option>
+          <option value="devuelto">Devuelto</option>
+          <option value="desechado">Desechado</option>
+        </select>
+        <button type="submit" class="btn btn-secundario">Buscar</button>
+      </form>
+    </section>
+
+    <!-- Cuadrícula de objetos -->
+    <section class="grid-objetos">
+
+      <!-- Tarjeta 1 -->
+      <article class="tarjeta-objeto">
+        <div class="objeto-foto">
+          <!-- Para agregar una foto real, reemplaza este texto por: <img src="foto1.jpg" alt="Foto del objeto"> -->
+          Foto del objeto
+        </div>
+        <div class="objeto-cuerpo">
+          <div class="objeto-titulo-fila">
+            <h2>Nombre del objeto</h2>
+            <span class="estado estado-encontrado">Encontrado</span>
+          </div>
+          <ul class="detalles-lista">
+            <li><strong>Fecha de registro:</strong> <span>DD/MM/AAAA</span></li>
+            <li><strong>Lugar encontrado:</strong> <span>—</span></li>
+            <li><strong>Reportado por:</strong> <span>—</span></li>
+            <li><strong>Teléfono:</strong> <span>449 000 0000</span></li>
+            <li><strong>Correo institucional:</strong> <span>st0000@utr.edu.mx</span></li>
+          </ul>
+        </div>
+        <div class="objeto-acciones">
+          <a href="historial.html" class="btn btn-secundario">Ver historial</a>
+          <a href="modificar.html" class="btn btn-primario">Editar</a>
+        </div>
+      </article>
+
+      <!-- Tarjeta 2 -->
+      <article class="tarjeta-objeto">
+        <div class="objeto-foto">
+          Foto del objeto
+        </div>
+        <div class="objeto-cuerpo">
+          <div class="objeto-titulo-fila">
+            <h2>Nombre del objeto</h2>
+            <span class="estado estado-devuelto">Devuelto</span>
+          </div>
+          <ul class="detalles-lista">
+            <li><strong>Fecha de registro:</strong> <span>DD/MM/AAAA</span></li>
+            <li><strong>Lugar encontrado:</strong> <span>—</span></li>
+            <li><strong>Reportado por:</strong> <span>—</span></li>
+            <li><strong>Teléfono:</strong> <span>449 000 0000</span></li>
+            <li><strong>Correo institucional:</strong> <span>st0000@utr.edu.mx</span></li>
+          </ul>
+        </div>
+        <div class="objeto-acciones">
+          <a href="historial.html" class="btn btn-secundario">Ver historial</a>
+          <a href="modificar.html" class="btn btn-primario">Editar</a>
+        </div>
+      </article>
+
+      <!-- Tarjeta 3 -->
+      <article class="tarjeta-objeto">
+        <div class="objeto-foto">
+          Foto del objeto
+        </div>
+        <div class="objeto-cuerpo">
+          <div class="objeto-titulo-fila">
+            <h2>Nombre del objeto</h2>
+            <span class="estado estado-desechado">Desechado</span>
+          </div>
+          <ul class="detalles-lista">
+            <li><strong>Fecha de registro:</strong> <span>DD/MM/AAAA</span></li>
+            <li><strong>Lugar encontrado:</strong> <span>—</span></li>
+            <li><strong>Reportado por:</strong> <span>—</span></li>
+            <li><strong>Teléfono:</strong> <span>449 000 0000</span></li>
+            <li><strong>Correo institucional:</strong> <span>st0000@utr.edu.mx</span></li>
+          </ul>
+        </div>
+        <div class="objeto-acciones">
+          <a href="historial.html" class="btn btn-secundario">Ver historial</a>
+          <a href="modificar.html" class="btn btn-primario">Editar</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    Sistema de Objetos Perdidos y Encontrados &mdash; Universidad Tecnológica El Retoño (UTR)
+  </footer>
+</body>
+</html>

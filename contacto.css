@@ -1,0 +1,160 @@
+.panel-superior {
+  background-color: var(--blanco);
+  border-radius: 10px;
+  padding: 24px 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-top: 5px solid var(--rojo-utr);
+  margin-bottom: 28px;
+}
+
+.panel-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.panel-encabezado h1 {
+  font-size: 1.6rem;
+  color: var(--texto-oscuro);
+}
+
+.panel-encabezado p {
+  font-size: 0.9rem;
+  color: var(--gris-texto);
+  margin-top: 4px;
+}
+
+/* Cuadrícula de tarjetas de contacto */
+.grid-contactos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.tarjeta-contacto {
+  background-color: var(--blanco);
+  border: 1px solid #e5e7eb;
+  border-top: 4px solid var(--rojo-utr);
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.contacto-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.contacto-encabezado h2 {
+  font-size: 1.08rem;
+  color: var(--texto-oscuro);
+  line-height: 1.3;
+}
+
+.etiqueta-area {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.etiqueta-area--escolares {
+  background-color: #f3f4f6;
+  color: #c8102e;
+  border: 1px solid #000000;
+}
+
+.etiqueta-area--seguridad {
+  background-color: #f3f4f6;
+  color: #c8102e;
+  border: 1px solid #000000;
+}
+
+.etiqueta-area--edificios {
+  background-color: #f3f4f6;
+  color: #c8102e;
+  border: 1px solid #000000;
+}
+
+.contacto-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.86rem;
+}
+
+.contacto-lista li {
+  border-bottom: 1px dashed #e5e7eb;
+  padding-bottom: 8px;
+}
+
+.contacto-lista li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.contacto-lista strong {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--gris-texto);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.contacto-lista span,
+.contacto-lista a {
+  color: var(--texto-oscuro);
+  font-size: 0.88rem;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.contacto-lista a.enlace-correo {
+  color: var(--rojo-utr);
+  font-weight: 500;
+}
+
+.contacto-lista a.enlace-correo:hover {
+  text-decoration: underline;
+}
+
+.contacto-acciones {
+  display: flex;
+  gap: 10px;
+  padding-top: 8px;
+}
+
+.contacto-acciones .btn {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+}
+
+@media (max-width: 960px) {
+  .grid-contactos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .panel-superior {
+    padding: 20px;
+  }
+
+  .grid-contactos {
+    grid-template-columns: 1fr;
+  }
+}

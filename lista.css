@@ -1,0 +1,139 @@
+.panel-superior {
+  background-color: var(--blanco);
+  border-radius: 10px;
+  padding: 24px 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-top: 5px solid var(--rojo-utr);
+  margin-bottom: 28px;
+}
+
+.panel-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.panel-encabezado h1 {
+  font-size: 1.6rem;
+  color: var(--texto-oscuro);
+}
+
+.panel-encabezado p {
+  font-size: 0.9rem;
+  color: var(--gris-texto);
+  margin-top: 4px;
+}
+
+/* Cuadrícula de tarjetas de objetos */
+.grid-objetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.tarjeta-objeto {
+  background-color: var(--blanco);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.objeto-foto {
+  height: 180px;
+  background-color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gris-texto);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+  position: relative;
+}
+
+.objeto-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.objeto-cuerpo {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.objeto-titulo-fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.objeto-titulo-fila h2 {
+  font-size: 1.15rem;
+  color: var(--texto-oscuro);
+}
+
+.detalles-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--gris-texto);
+}
+
+.detalles-lista li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px dashed #e5e7eb;
+  padding-bottom: 6px;
+}
+
+.detalles-lista li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.detalles-lista strong {
+  color: var(--texto-oscuro);
+  font-weight: 600;
+}
+
+.detalles-lista span {
+  text-align: right;
+  word-break: break-word;
+}
+
+.objeto-acciones {
+  padding: 14px 20px;
+  background-color: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  gap: 10px;
+}
+
+.objeto-acciones .btn {
+  flex: 1;
+}
+
+@media (max-width: 680px) {
+  .panel-superior {
+    padding: 20px;
+  }
+
+  .grid-objetos {
+    grid-template-columns: 1fr;
+  }
+}
