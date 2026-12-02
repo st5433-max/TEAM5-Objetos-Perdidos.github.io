@@ -1,169 +1,187 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Números y Correos de Contacto - UTR</title>
-  <link rel="icon" href="icon.png" type="image/png">
-  <link rel="stylesheet" href="index.css">
-  <link rel="stylesheet" href="contacto.css">
-</head>
-<body>
-
-  <!-- Encabezado institucional -->
-  <header>
-    <div class="logos">
-      <img src="logo-bis.png" alt="Universidad Tecnológica El Retoño y BIS Universities">
-    </div>
-
-    <nav>
-      <a href="index.html">Inicio</a>
-      <a href="lista.html">Lista de Objetos</a>
-      <a href="historial.html">Historial</a>
-      <a href="modificar.html">Modificar Objeto</a>
-      <a href="contacto.html" class="activo">Contacto</a>
-    </nav>
-  </header>
-
-  <!-- Contenido principal -->
-  <main>
-    <section class="panel-superior">
-      <div class="panel-encabezado">
-        <div>
-          <h1>Números y Correos de Contacto</h1>
-          <p>Directorio de áreas y responsables para reportes, aclaraciones y entrega de objetos.</p>
-        </div>
-        <a href="modificar.html" class="btn btn-primario">Registrar Objeto</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Números y Correos de Contacto - UTR</title>
+    <link rel="icon" href="icon.png" type="image/png" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="contacto.css" />
+  </head>
+  <body>
+    <!-- Encabezado institucional -->
+    <header>
+      <div class="logos">
+        <img
+          src="logo-bis.png"
+          alt="Universidad Tecnológica El Retoño y BIS Universities"
+        />
       </div>
-
-      <form class="barra-filtro" action="#" method="get">
-        <input type="text" name="buscar" placeholder="Buscar por área, responsable, teléfono o correo...">
-        <select name="area">
-          <option value="">Todas las áreas</option>
-          <option value="servicios-escolares">Servicios Escolares</option>
-          <option value="seguridad">Seguridad y Acceso</option>
-          <option value="biblioteca">Biblioteca y Edificios</option>
-        </select>
-        <button type="submit" class="btn btn-secundario">Buscar</button>
-      </form>
-    </section>
-
-    <section class="grid-contactos">
-
-      <!-- Tarjeta 1 -->
-      <article class="tarjeta-contacto">
-        <div>
-          <div class="contacto-encabezado">
-            <h2>Edificio de Vinculación</h2>
-            <span class="etiqueta-area etiqueta-area--escolares">Servicios Escolares</span>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="lista.html">Lista de Objetos</a>
+        <a href="historial.html">Historial</a>
+        <a href="modificar.html">Modificar Objeto</a>
+        <a href="contacto.html" class="activo">Contacto</a>
+      </nav>
+    </header>
+    <!-- Contenido principal -->
+    <main>
+      <section class="panel-superior">
+        <div class="panel-encabezado">
+          <div>
+            <h1>Números y Correos de Contacto</h1>
+            <p>
+              Directorio de áreas y responsables para reportes, aclaraciones y
+              entrega de objetos.
+            </p>
           </div>
-          <ul class="contacto-lista">
-            <li>
-              <strong>Responsable</strong>
-              <p> &mdash; </p>
-            </li>
-            <li>
-              <strong>Teléfono</strong>
-              <p> &mdash; </p>
-            </li>
-            <li>
-              <strong>Correo</strong>
-              <a href="mailto: st####@utr.edu.mx" class="enlace-correo">st####@utr.edu.mx</a>
-            </li>
-            <li>
-              <strong>Horario</strong>
-              <p> &mdash; </p>
-            </li>
-            <li>
-              <strong>Ubicación</strong>
-              <p> &mdash; </p>
-            </li>
-          </ul>
+          <a href="modificar.html" class="btn btn-primario">Registrar Objeto</a>
         </div>
-        <div class="contacto-acciones">
-          <a href="mailto:st####@utr.edu.mx" class="btn btn-secundario">Enviar correo</a>
-          <a href="tel: &mdash;" class="btn btn-primario">Llamar ahora</a>
-        </div>
-      </article>
-
-      <!-- Tarjeta 2 -->
-      <article class="tarjeta-contacto">
-        <div>
-          <div class="contacto-encabezado">
-            <h2>Caseta de Vigilancia UTR</h2>
-            <span class="etiqueta-area etiqueta-area--seguridad">Seguridad y Acceso</span>
+        <form class="barra-filtro" action="#" method="get">
+          <input
+            type="text"
+            name="buscar"
+            placeholder="Buscar por área, responsable, teléfono o correo..."
+          />
+          <select name="area">
+            <option value="">Todas las áreas</option>
+            <option value="servicios-escolares">Servicios Escolares</option>
+            <option value="seguridad">Seguridad y Acceso</option>
+            <option value="biblioteca">Biblioteca y Edificios</option>
+          </select>
+          <button type="submit" class="btn btn-secundario">Buscar</button>
+        </form>
+      </section>
+      <section class="grid-contactos">
+        <!-- Tarjeta 1 -->
+        <article class="tarjeta-contacto">
+          <div>
+            <div class="contacto-encabezado">
+              <h2>Edificio de Vinculación</h2>
+              <span class="etiqueta-area etiqueta-area--escolares"
+                >Servicios Escolares</span
+              >
+            </div>
+            <ul class="contacto-lista">
+              <li>
+                <strong>Responsable</strong>
+                <p>&mdash;</p>
+              </li>
+              <li>
+                <strong>Teléfono</strong>
+                <p>&mdash;</p>
+              </li>
+              <li>
+                <strong>Correo</strong>
+                <a href="mailto: st####@utr.edu.mx" class="enlace-correo"
+                  >st####@utr.edu.mx</a
+                >
+              </li>
+              <li>
+                <strong>Horario</strong>
+                <p>&mdash;</p>
+              </li>
+              <li>
+                <strong>Ubicación</strong>
+                <p>&mdash;</p>
+              </li>
+            </ul>
           </div>
-          <ul class="contacto-lista">
-            <li>
-              <strong>Responsable</strong>
-              <p> &mdash; </p>
-            </li>
-            <li>
-              <strong>Teléfono</strong>
-              <p> &mdash; </p>
-            </li>
-            <li>
-              <strong>Correo</strong>
-              <a href="mailto:st####@utr.edu.mx" class="enlace-correo">st####@utr.edu.mx</a>
-            </li>
-            <li>
-              <strong>Horario</strong>
-              <p> &mdash; </p>
-            </li>
-            <li>
-              <strong>Ubicación</strong>
-              <p> &mdash; </p>
-            </li>
-          </ul>
-        </div>
-        <div class="contacto-acciones">
-          <a href="mailto:st####@utr.edu.mx" class="btn btn-secundario">Enviar correo</a>
-          <a href="tel: &mdash; " class="btn btn-primario">Llamar ahora</a>
-        </div>
-      </article>
-
-      <!-- Tarjeta 3 -->
-      <article class="tarjeta-contacto">
-        <div>
-          <div class="contacto-encabezado">
-            <h2>Learning Commons</h2>
-            <span class="etiqueta-area etiqueta-area--edificios">Biblioteca y Cubiculos</span>
+          <div class="contacto-acciones">
+            <a href="mailto:st####@utr.edu.mx" class="btn btn-secundario"
+              >Enviar correo</a
+            >
+            <a href="tel: &mdash;" class="btn btn-primario">Llamar ahora</a>
           </div>
-          <ul class="contacto-lista">
-            <li>
-              <strong>Responsable</strong>
-              <p> &mdash; </p>
-            </li>
-            <li>
-              <strong>Teléfono</strong>
-              <p> &mdash; </p>
-            </li>
-            <li>
-              <strong>Correo</strong>
-              <a href="mailto:st####.edu.mx" class="enlace-correo">st####.edu.mx</a>
-            </li>
-            <li>
-              <strong>Horario</strong>
-              <p> &mdash; </p>
-            </li>
-            <li>
-              <strong>Ubicación</strong>
-              <p> &mdash; </p>
-            </li>
-          </ul>
-        </div>
-        <div class="contacto-acciones">
-          <a href="mailto:st####.edu.mx" class="btn btn-secundario">Enviar correo</a>
-          <a href="tel:&mdash;" class="btn btn-primario">Llamar ahora</a>
-        </div>
-      </article>
-
-    </section>
-  </main>
-
-  <footer>
-    Sistema de Objetos Perdidos y Encontrados &mdash; Universidad Tecnológica El Retoño (UTR)
-  </footer>
-
-</body>
+        </article>
+        <!-- Tarjeta 2 -->
+        <article class="tarjeta-contacto">
+          <div>
+            <div class="contacto-encabezado">
+              <h2>Caseta de Vigilancia UTR</h2>
+              <span class="etiqueta-area etiqueta-area--seguridad"
+                >Seguridad y Acceso</span
+              >
+            </div>
+            <ul class="contacto-lista">
+              <li>
+                <strong>Responsable</strong>
+                <p>&mdash;</p>
+              </li>
+              <li>
+                <strong>Teléfono</strong>
+                <p>&mdash;</p>
+              </li>
+              <li>
+                <strong>Correo</strong>
+                <a href="mailto:st####@utr.edu.mx" class="enlace-correo"
+                  >st####@utr.edu.mx</a
+                >
+              </li>
+              <li>
+                <strong>Horario</strong>
+                <p>&mdash;</p>
+              </li>
+              <li>
+                <strong>Ubicación</strong>
+                <p>&mdash;</p>
+              </li>
+            </ul>
+          </div>
+          <div class="contacto-acciones">
+            <a href="mailto:st####@utr.edu.mx" class="btn btn-secundario"
+              >Enviar correo</a
+            >
+            <a href="tel: &mdash; " class="btn btn-primario">Llamar ahora</a>
+          </div>
+        </article>
+        <!-- Tarjeta 3 -->
+        <article class="tarjeta-contacto">
+          <div>
+            <div class="contacto-encabezado">
+              <h2>Learning Commons</h2>
+              <span class="etiqueta-area etiqueta-area--edificios"
+                >Biblioteca y Cubiculos</span
+              >
+            </div>
+            <ul class="contacto-lista">
+              <li>
+                <strong>Responsable</strong>
+                <p>&mdash;</p>
+              </li>
+              <li>
+                <strong>Teléfono</strong>
+                <p>&mdash;</p>
+              </li>
+              <li>
+                <strong>Correo</strong>
+                <a href="mailto:st####.edu.mx" class="enlace-correo"
+                  >st####.edu.mx</a
+                >
+              </li>
+              <li>
+                <strong>Horario</strong>
+                <p>&mdash;</p>
+              </li>
+              <li>
+                <strong>Ubicación</strong>
+                <p>&mdash;</p>
+              </li>
+            </ul>
+          </div>
+          <div class="contacto-acciones">
+            <a href="mailto:st####.edu.mx" class="btn btn-secundario"
+              >Enviar correo</a
+            >
+            <a href="tel:&mdash;" class="btn btn-primario">Llamar ahora</a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer>
+      Sistema de Objetos Perdidos y Encontrados &mdash; Universidad Tecnológica
+      El Retoño (UTR)
+    </footer>
+  </body>
 </html>
