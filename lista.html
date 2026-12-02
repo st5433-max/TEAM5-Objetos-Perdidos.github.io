@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Historial del Objeto - Objetos Perdidos UTR</title>
+    <title>Lista de Objetos Perdidos - UTR</title>
     <link rel="icon" href="icon.png" type="image/png" />
     <link rel="stylesheet" href="index.css" />
-    <link rel="stylesheet" href="historial.css" />
+    <link rel="stylesheet" href="lista.css" />
   </head>
   <body>
     <!-- Encabezado institucional -->
@@ -19,138 +19,127 @@
       </div>
       <nav>
         <a href="index.html">Inicio</a>
-        <a href="lista.html">Lista de Objetos</a>
-        <a href="historial.html" class="activo">Historial</a>
+        <a href="lista.html" class="activo">Lista de Objetos</a>
+        <a href="historial.html">Historial</a>
         <a href="modificar.html">Modificar Objeto</a>
         <a href="contacto.html">Contactos</a>
       </nav>
     </header>
     <!-- Contenido principal -->
     <main>
-      <section class="tarjeta">
-        <div class="tarjeta-encabezado">
+      <section class="panel-superior">
+        <div class="panel-encabezado">
           <div>
-            <h1>Historial del Objeto</h1>
+            <h1>Lista de Objetos Perdidos</h1>
             <p>
-              Registro cronológico de cambios de estado y movimientos del
-              objeto.
+              Consulta los objetos registrados, su estado actual y los datos de
+              contacto.
             </p>
           </div>
-          <a href="modificar.html" class="btn btn-primario">Editar estado</a>
+          <a href="modificar.html" class="btn btn-primario"
+            >Registrar / Modificar</a>
         </div>
-        <!-- Barra de búsqueda / filtro visual -->
+        <!-- Barra de búsqueda y filtro -->
         <form class="barra-filtro" action="#" method="get">
           <input
             type="text"
             name="buscar"
-            placeholder="Buscar por nombre del objeto o folio..."
-          />
+            placeholder="Buscar por nombre del objeto, lugar o correo..."/>
           <select name="estado">
             <option value="">Todos los estados</option>
             <option value="encontrado">Encontrado</option>
             <option value="devuelto">Devuelto</option>
             <option value="desechado">Desechado</option>
           </select>
-          <button type="submit" class="btn btn-secundario">Filtrar</button>
+          <button type="submit" class="btn btn-secundario">Buscar</button>
         </form>
-        <!-- Datos generales del objeto consultado -->
-        <div class="resumen-objeto">
-          <div class="resumen-dato">
-            <span>Objeto</span>
-            <strong>—</strong>
-          </div>
-          <div class="resumen-dato">
-            <span>Lugar encontrado</span>
-            <strong>—</strong>
-          </div>
-          <div class="resumen-dato">
-            <span>Reportado por</span>
-            <strong>—</strong>
-          </div>
-          <div class="resumen-dato">
-            <span>Estado actual</span>
-            <span class="estado estado-encontrado">Encontrado</span>
-          </div>
-        </div>
-        <!-- Línea de tiempo de cambios de estado -->
-        <h2 class="titulo-seccion">Línea de tiempo de eventos</h2>
-        <ul class="linea-tiempo">
-          <li class="evento">
-            <div class="evento-contenido">
-              <div class="evento-encabezado">
-                <span class="estado estado-encontrado">Encontrado</span>
-                <span class="evento-fecha">DD/MM/AAAA</span>
-              </div>
-              <p class="evento-descripcion">
-                Objeto registrado inicialmente en el sistema por el personal o
-                estudiante.
-              </p>
+      </section>
+      <!-- Cuadrícula de objetos -->
+      <section class="grid-objetos">
+        <!-- Tarjeta 1 -->
+        <article class="tarjeta-objeto">
+          <div class="objeto-foto"></div>
+          <div class="objeto-cuerpo">
+            <div class="objeto-titulo-fila">
+              <h2>Nombre del objeto</h2>
+              <span class="estado estado-encontrado">Encontrado</span>
             </div>
-          </li>
-          <li class="evento">
-            <div class="evento-contenido">
-              <div class="evento-encabezado">
-                <span class="estado estado-devuelto">Devuelto</span>
-                <span class="evento-fecha">DD/MM/AAAA</span>
-              </div>
-              <p class="evento-descripcion">
-                Cambio de estado registrado tras la entrega al propietario
-                correspondiente.
-              </p>
+            <ul class="detalles-lista">
+              <li>
+                <strong>Fecha de registro:</strong> <span>DD/MM/AAAA</span>
+              </li>
+              <li><strong>Lugar encontrado:</strong> <span>—</span></li>
+              <li><strong>Reportado por:</strong> <span>—</span></li>
+              <li><strong>Teléfono:</strong> <span>449 000 0000</span></li>
+              <li>
+                <strong>Correo institucional:</strong>
+                <span>st0000@utr.edu.mx</span>
+              </li>
+            </ul>
+          </div>
+          <div class="objeto-acciones">
+            <a href="historial.html" class="btn btn-secundario"
+              >Ver historial</a
+            >
+            <a href="modificar.html" class="btn btn-primario">Editar</a>
+          </div>
+        </article>
+        <!-- Tarjeta 2 -->
+        <article class="tarjeta-objeto">
+          <div class="objeto-foto">Foto del objeto</div>
+          <div class="objeto-cuerpo">
+            <div class="objeto-titulo-fila">
+              <h2>Nombre del objeto</h2>
+              <span class="estado estado-devuelto">Devuelto</span>
             </div>
-          </li>
-          <li class="evento">
-            <div class="evento-contenido">
-              <div class="evento-encabezado">
-                <span class="estado estado-desechado">Desechado</span>
-                <span class="evento-fecha">DD/MM/AAAA</span>
-              </div>
-              <p class="evento-descripcion">
-                Objeto dado de baja tras concluir el periodo de resguardo
-                institucional.
-              </p>
+            <ul class="detalles-lista">
+              <li>
+                <strong>Fecha de registro:</strong> <span>DD/MM/AAAA</span>
+              </li>
+              <li><strong>Lugar encontrado:</strong> <span>—</span></li>
+              <li><strong>Reportado por:</strong> <span>—</span></li>
+              <li><strong>Teléfono:</strong> <span>449 000 0000</span></li>
+              <li>
+                <strong>Correo institucional:</strong>
+                <span>st0000@utr.edu.mx</span>
+              </li>
+            </ul>
+          </div>
+          <div class="objeto-acciones">
+            <a href="historial.html" class="btn btn-secundario"
+              >Ver historial</a
+            >
+            <a href="modificar.html" class="btn btn-primario">Editar</a>
+          </div>
+        </article>
+        <!-- Tarjeta 3 -->
+        <article class="tarjeta-objeto">
+          <div class="objeto-foto">Foto del objeto</div>
+          <div class="objeto-cuerpo">
+            <div class="objeto-titulo-fila">
+              <h2>Nombre del objeto</h2>
+              <span class="estado estado-desechado">Desechado</span>
             </div>
-          </li>
-        </ul>
-        <!-- Tabla resumida de historial -->
-        <h2 class="titulo-seccion">Detalle de movimientos</h2>
-        <div class="tabla-contenedor">
-          <table>
-            <thead>
-              <tr>
-                <th>Fecha</th>
-                <th>Estado</th>
-                <th>Responsable / Correo</th>
-                <th>Observaciones</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>DD/MM/AAAA</td>
-                <td>
-                  <span class="estado estado-encontrado">Encontrado</span>
-                </td>
-                <td>st0000@utr.edu.mx</td>
-                <td>—</td>
-              </tr>
-              <tr>
-                <td>DD/MM/AAAA</td>
-                <td><span class="estado estado-devuelto">Devuelto</span></td>
-                <td>st0000@utr.edu.mx</td>
-                <td>—</td>
-              </tr>
-              <tr>
-                <td>DD/MM/AAAA</td>
-                <td><span class="estado estado-desechado">Desechado</span></td>
-                <td>st0000@utr.edu.mx</td>
-                <td>—</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="acciones-pie">
-          <a href="lista.html" class="btn btn-secundario">Volver a la lista</a>
-        </div>
+            <ul class="detalles-lista">
+              <li>
+                <strong>Fecha de registro:</strong> <span>DD/MM/AAAA</span>
+              </li>
+              <li><strong>Lugar encontrado:</strong> <span>—</span></li>
+              <li><strong>Reportado por:</strong> <span>—</span></li>
+              <li><strong>Teléfono:</strong> <span>449 000 0000</span></li>
+              <li>
+                <strong>Correo institucional:</strong>
+                <span>st0000@utr.edu.mx</span>
+              </li>
+            </ul>
+          </div>
+          <div class="objeto-acciones">
+            <a href="historial.html" class="btn btn-secundario"
+              >Ver historial</a
+            >
+            <a href="modificar.html" class="btn btn-primario">Editar</a>
+          </div>
+        </article>
       </section>
     </main>
     <footer>
