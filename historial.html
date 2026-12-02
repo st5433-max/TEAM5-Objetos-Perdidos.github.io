@@ -1,156 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Historial del Objeto - Objetos Perdidos UTR</title>
-  <link rel="icon" href="icon.png" type="image/png">
-  <link rel="stylesheet" href="index.css">
-  <link rel="stylesheet" href="historial.css">
-</head>
-<body>
-
-  <!-- Encabezado institucional -->
-  <header>
-    <div class="logos">
-      <img src="logo-bis.png" alt="Universidad Tecnológica El Retoño y BIS Universities">
-    </div>
-
-    <nav>
-      <a href="index.html">Inicio</a>
-      <a href="lista.html">Lista de Objetos</a>
-      <a href="historial.html" class="activo">Historial</a>
-      <a href="modificar.html">Modificar Objeto</a>
-       <a href="contacto.html">Contactos</a>
-    </nav>
-  </header>
-  <!-- Contenido principal -->
-  <main>
-    <section class="tarjeta">
-      <div class="tarjeta-encabezado">
-        <div>
-          <h1>Historial del Objeto</h1>
-          <p>Registro cronológico de cambios de estado y movimientos del objeto.</p>
-        </div>
-        <a href="modificar.html" class="btn btn-primario">Editar estado</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Historial del Objeto - Objetos Perdidos UTR</title>
+    <link rel="icon" href="icon.png" type="image/png" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="historial.css" />
+  </head>
+  <body>
+    <!-- Encabezado institucional -->
+    <header>
+      <div class="logos">
+        <img
+          src="logo-bis.png"
+          alt="Universidad Tecnológica El Retoño y BIS Universities"
+        />
       </div>
-
-      <!-- Barra de búsqueda / filtro visual -->
-      <form class="barra-filtro" action="#" method="get">
-        <input type="text" name="buscar" placeholder="Buscar por nombre del objeto o folio...">
-        <select name="estado">
-          <option value="">Todos los estados</option>
-          <option value="encontrado">Encontrado</option>
-          <option value="devuelto">Devuelto</option>
-          <option value="desechado">Desechado</option>
-        </select>
-        <button type="submit" class="btn btn-secundario">Filtrar</button>
-      </form>
-
-      <!-- Datos generales del objeto consultado -->
-      <div class="resumen-objeto">
-        <div class="resumen-dato">
-          <span>Objeto</span>
-          <strong>—</strong>
-        </div>
-        <div class="resumen-dato">
-          <span>Lugar encontrado</span>
-          <strong>—</strong>
-        </div>
-        <div class="resumen-dato">
-          <span>Reportado por</span>
-          <strong>—</strong>
-        </div>
-        <div class="resumen-dato">
-          <span>Estado actual</span>
-          <span class="estado estado-encontrado">Encontrado</span>
-        </div>
-      </div>
-
-      <!-- Línea de tiempo de cambios de estado -->
-      <h2 class="titulo-seccion">Línea de tiempo de eventos</h2>
-      <ul class="linea-tiempo">
-        <li class="evento">
-          <div class="evento-contenido">
-            <div class="evento-encabezado">
-              <span class="estado estado-encontrado">Encontrado</span>
-              <span class="evento-fecha">DD/MM/AAAA</span>
-            </div>
-            <p class="evento-descripcion">
-              Objeto registrado inicialmente en el sistema por el personal o estudiante.
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="lista.html">Lista de Objetos</a>
+        <a href="historial.html" class="activo">Historial</a>
+        <a href="modificar.html">Modificar Objeto</a>
+        <a href="contacto.html">Contactos</a>
+      </nav>
+    </header>
+    <!-- Contenido principal -->
+    <main>
+      <section class="tarjeta">
+        <div class="tarjeta-encabezado">
+          <div>
+            <h1>Historial del Objeto</h1>
+            <p>
+              Registro cronológico de cambios de estado y movimientos del
+              objeto.
             </p>
           </div>
-        </li>
-
-        <li class="evento">
-          <div class="evento-contenido">
-            <div class="evento-encabezado">
-              <span class="estado estado-devuelto">Devuelto</span>
-              <span class="evento-fecha">DD/MM/AAAA</span>
-            </div>
-            <p class="evento-descripcion">
-              Cambio de estado registrado tras la entrega al propietario correspondiente.
-            </p>
+          <a href="modificar.html" class="btn btn-primario">Editar estado</a>
+        </div>
+        <!-- Barra de búsqueda / filtro visual -->
+        <form class="barra-filtro" action="#" method="get">
+          <input
+            type="text"
+            name="buscar"
+            placeholder="Buscar por nombre del objeto o folio..."
+          />
+          <select name="estado">
+            <option value="">Todos los estados</option>
+            <option value="encontrado">Encontrado</option>
+            <option value="devuelto">Devuelto</option>
+            <option value="desechado">Desechado</option>
+          </select>
+          <button type="submit" class="btn btn-secundario">Filtrar</button>
+        </form>
+        <!-- Datos generales del objeto consultado -->
+        <div class="resumen-objeto">
+          <div class="resumen-dato">
+            <span>Objeto</span>
+            <strong>—</strong>
           </div>
-        </li>
-
-        <li class="evento">
-          <div class="evento-contenido">
-            <div class="evento-encabezado">
-              <span class="estado estado-desechado">Desechado</span>
-              <span class="evento-fecha">DD/MM/AAAA</span>
-            </div>
-            <p class="evento-descripcion">
-              Objeto dado de baja tras concluir el periodo de resguardo institucional.
-            </p>
+          <div class="resumen-dato">
+            <span>Lugar encontrado</span>
+            <strong>—</strong>
           </div>
-        </li>
-      </ul>
-
-      <!-- Tabla resumida de historial -->
-      <h2 class="titulo-seccion">Detalle de movimientos</h2>
-      <div class="tabla-contenedor">
-        <table>
-          <thead>
-            <tr>
-              <th>Fecha</th>
-              <th>Estado</th>
-              <th>Responsable / Correo</th>
-              <th>Observaciones</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>DD/MM/AAAA</td>
-              <td><span class="estado estado-encontrado">Encontrado</span></td>
-              <td>st0000@utr.edu.mx</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td>DD/MM/AAAA</td>
-              <td><span class="estado estado-devuelto">Devuelto</span></td>
-              <td>st0000@utr.edu.mx</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td>DD/MM/AAAA</td>
-              <td><span class="estado estado-desechado">Desechado</span></td>
-              <td>st0000@utr.edu.mx</td>
-              <td>—</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="acciones-pie">
-        <a href="lista.html" class="btn btn-secundario">Volver a la lista</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    Sistema de Objetos Perdidos y Encontrados &mdash; Universidad Tecnológica El Retoño (UTR)
-  </footer>
-
-</body>
+          <div class="resumen-dato">
+            <span>Reportado por</span>
+            <strong>—</strong>
+          </div>
+          <div class="resumen-dato">
+            <span>Estado actual</span>
+            <span class="estado estado-encontrado">Encontrado</span>
+          </div>
+        </div>
+        <!-- Línea de tiempo de cambios de estado -->
+        <h2 class="titulo-seccion">Línea de tiempo de eventos</h2>
+        <ul class="linea-tiempo">
+          <li class="evento">
+            <div class="evento-contenido">
+              <div class="evento-encabezado">
+                <span class="estado estado-encontrado">Encontrado</span>
+                <span class="evento-fecha">DD/MM/AAAA</span>
+              </div>
+              <p class="evento-descripcion">
+                Objeto registrado inicialmente en el sistema por el personal o
+                estudiante.
+              </p>
+            </div>
+          </li>
+          <li class="evento">
+            <div class="evento-contenido">
+              <div class="evento-encabezado">
+                <span class="estado estado-devuelto">Devuelto</span>
+                <span class="evento-fecha">DD/MM/AAAA</span>
+              </div>
+              <p class="evento-descripcion">
+                Cambio de estado registrado tras la entrega al propietario
+                correspondiente.
+              </p>
+            </div>
+          </li>
+          <li class="evento">
+            <div class="evento-contenido">
+              <div class="evento-encabezado">
+                <span class="estado estado-desechado">Desechado</span>
+                <span class="evento-fecha">DD/MM/AAAA</span>
+              </div>
+              <p class="evento-descripcion">
+                Objeto dado de baja tras concluir el periodo de resguardo
+                institucional.
+              </p>
+            </div>
+          </li>
+        </ul>
+        <!-- Tabla resumida de historial -->
+        <h2 class="titulo-seccion">Detalle de movimientos</h2>
+        <div class="tabla-contenedor">
+          <table>
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Estado</th>
+                <th>Responsable / Correo</th>
+                <th>Observaciones</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>DD/MM/AAAA</td>
+                <td>
+                  <span class="estado estado-encontrado">Encontrado</span>
+                </td>
+                <td>st0000@utr.edu.mx</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>DD/MM/AAAA</td>
+                <td><span class="estado estado-devuelto">Devuelto</span></td>
+                <td>st0000@utr.edu.mx</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>DD/MM/AAAA</td>
+                <td><span class="estado estado-desechado">Desechado</span></td>
+                <td>st0000@utr.edu.mx</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="acciones-pie">
+          <a href="lista.html" class="btn btn-secundario">Volver a la lista</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      Sistema de Objetos Perdidos y Encontrados &mdash; Universidad Tecnológica
+      El Retoño (UTR)
+    </footer>
+  </body>
 </html>
